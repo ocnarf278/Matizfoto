@@ -1,0 +1,222 @@
+/* =========================================================
+   Matiz Fotografía — Portafolio de bodas
+   Usa los mismos colores y fuentes de tu página principal.
+   ========================================================= */
+@font-face { font-family: 'Heading Now 84'; src: url('../Heading-Now-84-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'KyivType Sans'; src: url('../Dmitry Rastvortsev - KyivType Sans Light2.otf') format('opentype'); font-weight: 300; font-display: swap; }
+@font-face { font-family: 'KyivType Sans'; src: url('../Dmitry Rastvortsev - KyivType Sans Regular2.otf') format('opentype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'KyivType Sans'; src: url('../Dmitry Rastvortsev - KyivType Sans Medium2.otf') format('opentype'); font-weight: 500 700; font-display: swap; }
+
+:root {
+  --bg: #FAF8F5;
+  --off: #F2EEE8;
+  --ink: #0A1E2A;
+  --muted: #5C7080;
+  --line: rgba(0, 62, 81, .14);
+  --teal: #003E51;
+  --teal2: #004d66;
+  --amber: #E07B00;
+  --amber-d: #B96300;
+  --head: 'Heading Now 84', Georgia, serif;
+  --body: 'KyivType Sans', system-ui, sans-serif;
+  --ital: 'Cormorant Garamond', Georgia, serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--body); font-weight: 300; font-size: 1.05rem; line-height: 1.7;
+  color: var(--ink); background: var(--bg);
+  -webkit-font-smoothing: antialiased; overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+.wrap { width: min(100% - 12%, 1160px); margin-inline: auto; }
+
+/* ---------- Protección básica de imágenes ---------- */
+img {
+  display: block; max-width: 100%;
+  -webkit-user-drag: none; user-select: none; -webkit-user-select: none;
+  -webkit-touch-callout: none; /* evita "Guardar imagen" en iPhone */
+}
+
+/* ---------- Tipografía ---------- */
+h1, h2, h3 { font-family: var(--head); font-weight: 400; line-height: 1.08; letter-spacing: -.005em; }
+h1 { font-size: clamp(2.6rem, 6.5vw, 4.8rem); }
+h2 { font-size: clamp(2rem, 4vw, 3rem); }
+h3 { font-size: 1.6rem; }
+h1 em, h2 em, h3 em { font-family: var(--ital); font-style: italic; font-weight: 500; color: var(--amber); font-size: 1.08em; letter-spacing: 0; }
+.tag {
+  display: block; font-size: .68rem; font-weight: 500; letter-spacing: .22em;
+  text-transform: uppercase; color: var(--amber); margin-bottom: 18px;
+}
+
+/* ---------- Botones ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px 28px; border-radius: 2px;
+  font-family: var(--body); font-size: .8rem; font-weight: 500; letter-spacing: .06em;
+  cursor: pointer; border: none; transition: all .2s;
+}
+.btn-amber { background: var(--amber); color: #fff; }
+.btn-amber:hover { background: var(--amber-d); transform: translateY(-1px); }
+.btn-ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.3); }
+.btn-ghost:hover { border-color: rgba(255,255,255,.7); }
+.btn-chico { padding: 10px 18px; font-size: .74rem; }
+
+/* ---------- Navegación ---------- */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 900; height: 66px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 0 6%;
+  background: rgba(250, 248, 245, .93); backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(0, 62, 81, .07);
+}
+.nav .logo img { height: 38px; width: auto; }
+.nav-links { display: flex; align-items: center; gap: 28px; list-style: none; font-size: .8rem; font-weight: 400; }
+.nav-links a { color: var(--muted); transition: color .2s; }
+.nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--teal); }
+.nav-links a[aria-current="page"] { font-weight: 500; }
+
+/* ---------- Encabezado del portafolio ---------- */
+.intro {
+  background: var(--teal); color: #fff;
+  padding: 150px 6% 90px; position: relative; overflow: hidden;
+}
+.intro::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse at 85% 40%, rgba(224,123,0,.12), transparent 55%);
+}
+.intro .wrap { position: relative; z-index: 1; }
+.intro .tag { color: rgba(255,255,255,.45); }
+.intro p { max-width: 34rem; margin-top: 22px; color: rgba(255,255,255,.62); font-size: 1rem; }
+.linea { width: 48px; height: 3px; background: var(--amber); margin-top: 30px; }
+
+/* ---------- Tarjetas de bodas ---------- */
+.lista { padding: 90px 0 100px; }
+.bodas {
+  display: grid; gap: clamp(28px, 4vw, 56px) clamp(24px, 3vw, 40px);
+  grid-template-columns: repeat(2, 1fr); max-width: 980px; margin-inline: auto;
+}
+@media (max-width: 640px) { .bodas { grid-template-columns: 1fr; } }
+.boda-tarjeta { display: block; }
+.boda-tarjeta .marco { overflow: hidden; aspect-ratio: 4 / 5; background: var(--off); border-radius: 2px; }
+.boda-tarjeta img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.boda-tarjeta:hover img { transform: scale(1.04); }
+.boda-tarjeta small {
+  display: block; margin-top: 18px; font-size: .68rem; font-weight: 500;
+  letter-spacing: .18em; text-transform: uppercase; color: var(--muted);
+}
+.boda-tarjeta h3 { margin: 6px 0 8px; }
+.boda-tarjeta p { font-family: var(--ital); font-style: italic; font-size: 1.25rem; line-height: 1.4; color: var(--muted); }
+.boda-tarjeta .ver {
+  display: inline-block; margin-top: 14px; font-size: .74rem; font-weight: 500; letter-spacing: .08em;
+  color: var(--teal); border-bottom: 1px solid var(--amber); padding-bottom: 2px;
+}
+
+/* ---------- Página de una boda ---------- */
+.portada-boda { position: relative; height: min(92vh, 920px); overflow: hidden; background: var(--teal); }
+.portada-boda picture { display: contents; }
+.portada-boda img { width: 100%; height: 100%; object-fit: cover; }
+.portada-boda::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(2,25,32,.78), rgba(2,25,32,0) 60%);
+}
+.portada-boda .texto { position: absolute; z-index: 1; left: 6%; right: 6%; bottom: clamp(36px, 7vw, 72px); color: #fff; }
+.portada-boda .tag { color: rgba(255,255,255,.7); }
+.portada-boda h1 em { color: #F4B35E; }
+
+.historia { max-width: 44rem; margin: 0 auto; padding: clamp(70px, 9vw, 110px) 6%; }
+.historia p { font-size: clamp(1.1rem, 1.8vw, 1.25rem); color: var(--ink); }
+.historia p + p { margin-top: 1.1rem; }
+.historia .firma {
+  margin-top: 28px; font-family: var(--ital); font-style: italic; font-size: 1.3rem; color: var(--amber);
+}
+
+.bloque-titulo { margin: 0 0 28px; }
+/* Galería en filas justificadas: se leen en orden, de izquierda a derecha,
+   todas las fotos de una fila tienen la misma altura y ninguna se recorta.
+   Fotos verticales: agrega class="vertical" al <figure>. */
+.galeria { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 80px; }
+.galeria::after { content: ''; flex-grow: 999; } /* evita que la última fila se estire */
+.galeria figure {
+  --r: 1.5; /* proporción 3:2 (horizontal) */
+  flex: var(--r) 1 calc(var(--r) * 210px);
+  aspect-ratio: var(--r);
+  cursor: zoom-in; overflow: hidden; background: var(--off); border-radius: 2px;
+}
+.galeria figure.vertical { --r: .6667; } /* proporción 2:3 */
+.galeria figure img { width: 100%; height: 100%; object-fit: cover; transition: opacity .3s; }
+.galeria figure:hover img { opacity: .92; }
+.foto-ancha { margin: 0 0 80px; cursor: zoom-in; border-radius: 2px; overflow: hidden; background: var(--off); }
+.foto-ancha img { width: 100%; height: auto; }
+
+.cita { max-width: 40rem; margin: 0 auto 80px; text-align: center; }
+.cita p { font-family: var(--ital); font-style: italic; font-size: clamp(1.6rem, 3.4vw, 2.3rem); line-height: 1.3; color: var(--teal); }
+.cita small { display: block; margin-top: 14px; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+
+/* ---------- Llamado final ---------- */
+.cta { background: var(--teal); color: #fff; text-align: center; padding: clamp(80px, 10vw, 110px) 6%; position: relative; overflow: hidden; }
+.cta::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 110%, rgba(224,123,0,.14), transparent 55%); }
+.cta > * { position: relative; }
+.cta .tag { color: rgba(255,255,255,.4); }
+.cta h2 em { color: #F4B35E; }
+.cta p { color: rgba(255,255,255,.55); margin: 16px auto 34px; max-width: 32rem; font-size: .95rem; }
+.cta .acciones { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+.navegacion-bodas {
+  display: flex; justify-content: space-between; gap: 16px;
+  padding: 36px 6%; font-size: .8rem; font-weight: 500; color: var(--teal);
+  border-top: 1px solid var(--line);
+}
+.navegacion-bodas a:hover { color: var(--amber); }
+
+/* ---------- Pie ---------- */
+footer {
+  background: #021920; padding: 32px 6%;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+footer img { height: 30px; width: auto; filter: brightness(0) invert(1); opacity: .6; }
+footer p { font-size: .72rem; color: rgba(255,255,255,.3); }
+footer p a { color: rgba(255,255,255,.55); }
+
+/* ---------- Aparición suave ---------- */
+.r { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
+.r.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .r { opacity: 1; transform: none; transition: none; }
+  .boda-tarjeta img { transition: none; }
+}
+
+/* ---------- Visor de fotos ---------- */
+.lb {
+  position: fixed; inset: 0; z-index: 1000; background: rgba(2, 25, 32, .97);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s;
+}
+.lb.abierto { opacity: 1; visibility: visible; }
+.lb img {
+  max-width: 92vw; max-height: 86vh; width: auto; height: auto; object-fit: contain;
+  transition: opacity .25s; pointer-events: none; /* sin "guardar imagen" */
+}
+.lb img.cargando { opacity: 0; }
+.lb button {
+  position: absolute; background: none; border: 0; color: #fff; cursor: pointer;
+  font: 300 2.2rem/1 var(--body); padding: 14px; opacity: .65; transition: opacity .2s, color .2s;
+}
+.lb button:hover, .lb button:focus-visible { opacity: 1; color: var(--amber); }
+.lb .cerrar { top: 8px; right: 14px; }
+.lb .anterior { left: 8px; top: 50%; transform: translateY(-50%); }
+.lb .siguiente { right: 8px; top: 50%; transform: translateY(-50%); }
+.lb .contador { position: absolute; bottom: 18px; left: 0; right: 0; text-align: center; color: rgba(255,255,255,.5); font-size: .72rem; letter-spacing: .22em; }
+body.sin-scroll { overflow: hidden; }
+
+/* ---------- Celular ---------- */
+@media (max-width: 760px) {
+  .nav-links { gap: 16px; }
+  .intro { padding: 120px 6% 70px; }
+  .galeria { gap: 6px; }
+  .galeria figure { flex-basis: calc(var(--r) * 100px); }
+  .lb .anterior, .lb .siguiente { display: none; } /* en celular se desliza con el dedo */
+  .navegacion-bodas { flex-direction: column; text-align: center; }
+  footer { flex-direction: column; text-align: center; }
+}

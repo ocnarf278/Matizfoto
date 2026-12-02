@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cotización Bodas 2026 — Matiz Fotografía</title>
+  <style>
+    @font-face {
+      font-family: 'Heading Now 84';
+      src: url('Heading-Now-84-Regular.ttf') format('truetype');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'KyivType Sans';
+      src: url('Dmitry Rastvortsev - KyivType Sans Light2.otf') format('opentype');
+      font-weight: 300;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'KyivType Sans';
+      src: url('Dmitry Rastvortsev - KyivType Sans Regular2.otf') format('opentype');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'KyivType Sans';
+      src: url('Dmitry Rastvortsev - KyivType Sans Medium2.otf') format('opentype');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'KyivType Sans';
+      src: url('Dmitry Rastvortsev - KyivType Sans Bold-.otf') format('opentype');
+      font-weight: 600 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --teal:   #003E51;
+      --amber:  #E07B00;
+      --mint:   #CEE0D7;
+      --white:  #FFFFFF;
+      --off:    #F7F5F2;
+      --text:   #0A1E2A;
+      --muted:  #5C7080;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'KyivType Sans', sans-serif;
+      background: var(--white);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* ── LAYOUT ── */
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 6%; }
+
+    /* ── BUTTONS ── */
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 30px; border-radius: 2px;
+      font-family: 'KyivType Sans', sans-serif;
+      font-size: .82rem; font-weight: 500; letter-spacing: .06em;
+      cursor: pointer; border: none; transition: all .2s;
+    }
+    .btn-amber { background: var(--amber); color: #fff; }
+    .btn-amber:hover { background: #c56d00; transform: translateY(-1px); }
+    .btn-outline { background: transparent; color: var(--teal); border: 1.5px solid var(--teal); }
+    .btn-outline:hover { background: var(--teal); color: #fff; }
+
+    /* ════════════════════════
+       NAV
+    ════════════════════════ */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 999;
+      height: 62px;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 6%;
+      background: rgba(255,255,255,.94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(0,62,81,.07);
+    }
+    .nav-logo {
+      font-family: 'Heading Now 84', serif;
+      font-size: 1.3rem; font-weight: 600; color: var(--teal);
+    }
+    .nav-logo span { color: var(--amber); }
+    .nav-back {
+      font-size: .75rem; font-weight: 500; color: var(--muted);
+      display: flex; align-items: center; gap: 6px;
+      transition: color .2s;
+    }
+    .nav-back:hover { color: var(--text); }
+
+    /* ════════════════════════
+       HERO
+    ════════════════════════ */
+    #hero {
+      background: var(--teal);
+      padding: 130px 6% 80px;
+      position: relative; overflow: hidden;
+    }
+    #hero::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 80% 50%, rgba(224,123,0,.08), transparent 55%);
+      pointer-events: none;
+    }
+    .hero-inner { max-width: 860px; margin: 0 auto; position: relative; z-index: 1; }
+
+    .hero-eyebrow {
+      display: block;
+      font-size: .68rem; font-weight: 600; letter-spacing: .22em;
+      text-transform: uppercase; color: rgba(255,255,255,.35);
+      margin-bottom: 20px;
+    }
+    .hero-title {
+      font-family: 'Heading Now 84', serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 400;
+      color: #fff; line-height: 1.15;
+      margin-bottom: 18px;
+    }
+    .hero-sub {
+      font-size: .9rem; font-weight: 300;
+      color: rgba(255,255,255,.55);
+      max-width: 500px; line-height: 1.75;
+    }
+    .hero-divider {
+      width: 48px; height: 3px;
+      background: var(--amber);
+      margin: 28px 0;
+    }
+
+    /* ════════════════════════
+       INCLUIDO EN TODO
+    ════════════════════════ */
+    #incluido {
+      background: var(--off);
+      padding: 72px 6%;
+    }
+    .incluido-inner { max-width: 860px; margin: 0 auto; }
+
+    .eyebrow {
+      display: block;
+      font-family: 'KyivType Sans', sans-serif;
+      font-size: .68rem; font-weight: 500; letter-spacing: .22em;
+      text-transform: uppercase; color: var(--amber);
+      margin-bottom: 16px;
+    }
+    .section-title {
+      font-family: 'Heading Now 84', serif;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 300; line-height: 1.2;
+      margin-bottom: 36px;
+    }
+
+    .included-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      background: rgba(0,62,81,.08);
+      border: 1px solid rgba(0,62,81,.08);
+    }
+    .included-item {
+      background: var(--off);
+      padding: 24px 28px;
+      display: flex; align-items: flex-start; gap: 14px;
+    }
+    .inc-dot {
+      width: 6px; height: 6px;
+      background: var(--amber); border-radius: 50%;
+      flex-shrink: 0; margin-top: 7px;
+    }
+    .included-item strong {
+      display: block; font-size: .88rem;
+      font-weight: 600; color: var(--text);
+      margin-bottom: 3px;
+    }
+    .included-item span {
+      font-size: .8rem; color: var(--muted);
+    }
+
+    /* ════════════════════════
+       PAQUETES
+    ════════════════════════ */
+    #paquetes { padding: 80px 6%; background: var(--white); }
+    .paquetes-inner { max-width: 860px; margin: 0 auto; }
+    .paquetes-header { margin-bottom: 48px; }
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .pkg {
+      border: 1px solid rgba(0,62,81,.1);
+      border-radius: 3px;
+      padding: 32px 26px;
+      position: relative;
+      transition: transform .25s, box-shadow .25s;
+    }
+    .pkg:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,62,81,.09); }
+
+    /* Paquete destacado */
+    .pkg.featured {
+      border-color: var(--amber);
+      background: var(--teal);
+    }
+    .pkg.featured .pkg-name,
+    .pkg.featured .pkg-price,
+    .pkg.featured .pkg-per,
+    .pkg.featured .pkg-desc,
+    .pkg.featured .pkg-list li { color: rgba(255,255,255,.85); }
+    .pkg.featured .pkg-price { color: #fff; }
+    .pkg.featured .pkg-name { color: rgba(255,255,255,.5); }
+    .pkg.featured .pkg-list li::before { background: var(--amber); }
+    .pkg.featured .pkg-divider { background: rgba(255,255,255,.1); }
+
+    .pkg-badge {
+      position: absolute; top: -1px; left: 50%;
+      transform: translateX(-50%);
+      background: var(--amber); color: #fff;
+      font-size: .62rem; font-weight: 700;
+      letter-spacing: .14em; text-transform: uppercase;
+      padding: 5px 14px; border-radius: 0 0 4px 4px;
+      white-space: nowrap;
+    }
+
+    .pkg-name {
+      font-family: 'KyivType Sans', sans-serif;
+      font-size: .68rem; font-weight: 500;
+      letter-spacing: .18em; text-transform: uppercase;
+      color: var(--amber); margin-bottom: 20px;
+      display: block;
+    }
+    .pkg.featured .pkg-name { color: rgba(255,255,255,.45); }
+
+    .pkg-price {
+      font-family: 'Heading Now 84', serif;
+      font-size: 2.8rem; font-weight: 600;
+      color: var(--teal); line-height: 1;
+    }
+    .pkg-currency {
+      font-family: 'KyivType Sans', sans-serif;
+      font-size: .85rem; font-weight: 500;
+      vertical-align: super; margin-right: 2px;
+    }
+    .pkg-per {
+      display: block; font-size: .72rem;
+      color: var(--muted); margin-top: 4px; margin-bottom: 20px;
+    }
+
+    .pkg-divider {
+      height: 1px; background: rgba(0,62,81,.08);
+      margin: 20px 0;
+    }
+
+    .pkg-desc {
+      font-size: .82rem; color: var(--muted);
+      line-height: 1.7; margin-bottom: 20px;
+    }
+
+    .pkg-list { list-style: none; }
+    .pkg-list li {
+      font-size: .8rem; color: var(--muted);
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(0,62,81,.05);
+      display: flex; align-items: center; gap: 10px;
+    }
+    .pkg-list li:last-child { border-bottom: none; }
+    .pkg-list li::before {
+      content: '';
+      width: 12px; height: 1px;
+      background: var(--amber); flex-shrink: 0;
+    }
+
+    .pkg .btn { margin-top: 24px; width: 100%; justify-content: center; }
+    .pkg.featured .btn {
+      background: var(--amber); color: #fff;
+    }
+    .pkg.featured .btn:hover { background: #c56d00; }
+
+    /* ════════════════════════
+       ADICIONALES
+    ════════════════════════ */
+    #adicionales {
+      background: var(--off);
+      padding: 72px 6%;
+    }
+    .adicionales-inner { max-width: 860px; margin: 0 auto; }
+
+    .add-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 40px;
+    }
+    .add-item {
+      background: var(--white);
+      border-radius: 3px;
+      padding: 26px 24px;
+      border: 1px solid rgba(0,62,81,.08);
+    }
+    .add-name {
+      font-family: 'Heading Now 84', serif;
+      font-size: 1.15rem; font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .add-detail {
+      font-size: .78rem; color: var(--muted);
+      margin-bottom: 16px; line-height: 1.5;
+    }
+    .add-price {
+      font-family: 'Heading Now 84', serif;
+      font-size: 1.5rem; font-weight: 600;
+      color: var(--teal);
+    }
+    .add-price .add-cur {
+      font-family: 'KyivType Sans', sans-serif;
+      font-size: .75rem; vertical-align: super;
+      margin-right: 1px; font-weight: 500;
+    }
+
+    /* ════════════════════════
+       NOTAS
+    ════════════════════════ */
+    #notas { padding: 60px 6%; background: var(--white); }
+    .notas-inner {
+      max-width: 860px; margin: 0 auto;
+      border: 1px solid rgba(0,62,81,.08);
+      border-radius: 3px; padding: 36px 40px;
+    }
+    .notas-inner h3 {
+      font-family: 'Heading Now 84', serif;
+      font-size: 1.2rem; font-weight: 600;
+      margin-bottom: 20px; color: var(--text);
+    }
+    .nota-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .nota-list li {
+      font-size: .82rem; color: var(--muted);
+      display: flex; align-items: flex-start; gap: 10px;
+      line-height: 1.6;
+    }
+    .nota-list li::before {
+      content: '';
+      width: 16px; height: 1px;
+      background: var(--amber); flex-shrink: 0;
+      margin-top: 10px;
+    }
+
+    /* ════════════════════════
+       CTA FINAL
+    ════════════════════════ */
+    #cta {
+      background: var(--teal);
+      padding: 90px 6%;
+      text-align: center;
+      position: relative; overflow: hidden;
+    }
+    #cta::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 50% 110%, rgba(224,123,0,.1), transparent 55%);
+      pointer-events: none;
+    }
+    .cta-eyebrow {
+      display: block;
+      font-size: .68rem; font-weight: 600; letter-spacing: .22em;
+      text-transform: uppercase; color: rgba(255,255,255,.3);
+      margin-bottom: 18px;
+    }
+    .cta-title {
+      font-family: 'Heading Now 84', serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 400;
+      color: #fff; margin-bottom: 14px; line-height: 1.2;
+    }
+    .cta-sub {
+      font-size: .85rem; color: rgba(255,255,255,.4);
+      margin-bottom: 36px;
+    }
+
+    /* ════════════════════════
+       FOOTER
+    ════════════════════════ */
+    footer {
+      background: #021920;
+      padding: 32px 6%;
+      display: flex; align-items: center;
+      justify-content: space-between; gap: 16px;
+    }
+    .f-logo {
+      font-family: 'Heading Now 84', serif;
+      font-size: 1.1rem; font-weight: 600;
+      color: rgba(255,255,255,.45);
+    }
+    .f-logo span { color: var(--amber); }
+    footer p { font-size: .72rem; color: rgba(255,255,255,.18); }
+
+    /* ════════════════════════
+       REVEAL
+    ════════════════════════ */
+    .r {
+      opacity: 0; transform: translateY(20px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .r.in { opacity: 1; transform: none; }
+
+    /* ════════════════════════
+       RESPONSIVE
+    ════════════════════════ */
+    @media (max-width: 760px) {
+      .packages-grid { grid-template-columns: 1fr; }
+      .pkg.featured { margin: 0; }
+      .included-grid { grid-template-columns: 1fr; }
+      .add-grid { grid-template-columns: 1fr; }
+      .notas-inner { padding: 28px 24px; }
+      footer { flex-direction: column; text-align: center; }
+    }
+    /* Sin precios: todo se consulta por mensaje */
+    .paquetes-header .section-title { margin-bottom: 14px; }
+    .paquetes-nota { font-size: .88rem; color: var(--muted); max-width: 520px; line-height: 1.7; }
+    .pkg-name { margin-bottom: 4px; }
+    .add-link {
+      display: inline-block; font-size: .78rem; font-weight: 500; letter-spacing: .04em;
+      color: var(--teal); border-bottom: 1px solid var(--amber); padding-bottom: 2px;
+    }
+    .add-link:hover { color: var(--amber); }
+  </style>
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="site-nav">
+  <a href="./" class="nav-logo logo"><img src="logo.png" alt="Matiz Fotografía" style="height:38px;width:auto;display:block;"></a>
+  <ul class="nav-links" id="menu-principal">
+    <li><a href="./">Inicio</a></li>
+    <li><a href="portafolio/">Portafolio</a></li>
+    <li><a href="./#servicios">Servicios</a></li>
+    <li><a href="./#quien">Quién soy</a></li>
+    <li><a href="bodas.html" aria-current="page">Cotización</a></li>
+    <li class="menu-cta"><a class="btn btn-amber" href="https://wa.me/51986556723?text=Hola%2C%20me%20interesa%20una%20sesi%C3%B3n%20con%20Matiz%20Fotograf%C3%ADa" target="_blank" rel="noopener">Agenda una sesión</a></li>
+  </ul>
+  <div class="nav-right">
+    <a class="btn btn-amber" href="https://wa.me/51986556723?text=Hola%2C%20me%20interesa%20una%20sesi%C3%B3n%20con%20Matiz%20Fotograf%C3%ADa" target="_blank" rel="noopener">Agenda una sesión</a>
+    <button class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-inner">
+    <span class="hero-eyebrow">Cotización · Bodas 2026</span>
+    <h1 class="hero-title">El día más importante de tu vida<br>merece algo más que bonito.</h1>
+    <div class="hero-divider"></div>
+    <p class="hero-sub">Esta es mi propuesta para acompañarte el día de tu boda. Sin letra pequeña, sin sorpresas. Solo lo que necesitas saber para tomar la mejor decisión.</p>
+  </div>
+</section>
+
+
+<!-- ══ INCLUIDO EN TODO ══ -->
+<section id="incluido">
+  <div class="incluido-inner r">
+    <span class="eyebrow">En todos los paquetes</span>
+    <h2 class="section-title">Lo que siempre está incluido,<br>sin importar cuál elijas.</h2>
+
+    <div class="included-grid">
+      <div class="included-item">
+        <div class="inc-dot"></div>
+        <div>
+          <strong>Galería privada online</strong>
+          <span>Acceso exclusivo para ti y tu familia, con descarga directa.</span>
+        </div>
+      </div>
+      <div class="included-item">
+        <div class="inc-dot"></div>
+        <div>
+          <strong>Alta resolución</strong>
+          <span>Todas las fotos listas para imprimir en cualquier tamaño.</span>
+        </div>
+      </div>
+      <div class="included-item">
+        <div class="inc-dot"></div>
+        <div>
+          <strong>Edición profesional</strong>
+          <span>Cada foto revisada y editada a mano, una por una.</span>
+        </div>
+      </div>
+      <div class="included-item">
+        <div class="inc-dot"></div>
+        <div>
+          <strong>Entrega en 30 días</strong>
+          <span>Recibes tu galería completa en menos de un mes.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ PAQUETES ══ -->
+<section id="paquetes">
+  <div class="paquetes-inner">
+    <div class="paquetes-header r">
+      <span class="eyebrow">Paquetes</span>
+      <h2 class="section-title">Elige el que se adapta<br>a tu día.</h2>
+      <p class="paquetes-nota">Cada boda es distinta, así que la inversión la conversamos por mensaje. Escríbeme con tu fecha y lugar, y te envío tu cotización personalizada.</p>
+    </div>
+
+    <div class="packages-grid">
+
+      <!-- ESENCIAL -->
+      <div class="pkg r">
+        <span class="pkg-name">Esencial</span>
+        <div class="pkg-divider"></div>
+        <p class="pkg-desc">Para bodas íntimas. Cubro los momentos más importantes del día con tiempo suficiente para no perderse nada esencial.</p>
+        <ul class="pkg-list">
+          <li>6 horas de cobertura</li>
+          <li>200 fotos editadas</li>
+          <li>Galería privada online</li>
+          <li>Entrega en 30 días</li>
+        </ul>
+        <a href="https://wa.me/51986556723?text=Hola%20Franco,%20me%20interesa%20el%20paquete%20Esencial%20para%20mi%20boda." class="btn btn-outline">Consultar →</a>
+      </div>
+
+      <!-- COMPLETA (destacado) -->
+      <div class="pkg featured r" style="transition-delay:.1s">
+        <div class="pkg-badge">Más elegido</div>
+        <span class="pkg-name">Completa</span>
+        <div class="pkg-divider"></div>
+        <p class="pkg-desc">La cobertura que recomiendo para la mayoría de bodas. Tiempo suficiente para estar desde la preparación hasta bien entrada la fiesta.</p>
+        <ul class="pkg-list">
+          <li>8 horas de cobertura</li>
+          <li>300 fotos editadas</li>
+          <li>Galería privada online</li>
+          <li>Entrega en 30 días</li>
+        </ul>
+        <a href="https://wa.me/51986556723?text=Hola%20Franco,%20me%20interesa%20el%20paquete%20Completa%20para%20mi%20boda." class="btn btn-amber">Consultar →</a>
+      </div>
+
+      <!-- TODO -->
+      <div class="pkg r" style="transition-delay:.2s">
+        <span class="pkg-name">Todo</span>
+        <div class="pkg-divider"></div>
+        <p class="pkg-desc">Cobertura completa del día más la sesión de Pre-Boda incluida. Para quienes quieren que no quede nada sin fotografiar.</p>
+        <ul class="pkg-list">
+          <li>12 horas de cobertura</li>
+          <li>600 fotos editadas</li>
+          <li>Sesión Pre-Boda incluida</li>
+          <li>Galería privada online</li>
+          <li>Entrega en 30 días</li>
+        </ul>
+        <a href="https://wa.me/51986556723?text=Hola%20Franco,%20me%20interesa%20el%20paquete%20Todo%20para%20mi%20boda." class="btn btn-outline">Consultar →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ ADICIONALES ══ -->
+<section id="adicionales">
+  <div class="adicionales-inner r">
+    <span class="eyebrow">Adicionales</span>
+    <h2 class="section-title">Complementa tu paquete.</h2>
+
+    <div class="add-grid">
+      <div class="add-item">
+        <div class="add-name">Matrimonio Civil</div>
+        <div class="add-detail">2 horas · Evento separado</div>
+        <a class="add-link" href="https://wa.me/51986556723?text=Hola%20Franco,%20quiero%20consultar%20por%20el%20adicional%20de%20Matrimonio%20Civil.">Consultar →</a>
+      </div>
+      <div class="add-item">
+        <div class="add-name">Sesión Pre-Boda</div>
+        <div class="add-detail">Sesión de pareja antes del gran día · Locación a elegir</div>
+        <a class="add-link" href="https://wa.me/51986556723?text=Hola%20Franco,%20quiero%20consultar%20por%20la%20Sesi%C3%B3n%20Pre-Boda.">Consultar →</a>
+      </div>
+      <div class="add-item">
+        <div class="add-name">Foto Álbum</div>
+        <div class="add-detail">Álbum físico de tus mejores fotos · Impresión profesional</div>
+        <a class="add-link" href="https://wa.me/51986556723?text=Hola%20Franco,%20quiero%20consultar%20por%20el%20Foto%20%C3%81lbum.">Consultar →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ NOTAS ══ -->
+<section id="notas">
+  <div class="notas-inner r">
+    <h3>Antes de reservar, ten en cuenta:</h3>
+    <ul class="nota-list">
+      <li>Si la boda es fuera de Huánuco, los costos de traslado y alojamiento se coordinan por separado.</li>
+      <li>Las horas de cobertura se cuentan desde la llegada al primer punto hasta la salida del último evento.</li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- ══ CTA FINAL ══ -->
+<section id="cta">
+  <span class="cta-eyebrow">¿Tienes preguntas?</span>
+  <h2 class="cta-title r">Escríbeme. Sin compromiso,<br>sin formularios.</h2>
+  <p class="cta-sub r">Respondo en menos de 24 horas.</p>
+  <a href="https://wa.me/51986556723?text=Hola%20Franco,%20vi%20tu%20cotización%20de%20bodas%20y%20quiero%20saber%20más." class="btn btn-amber r">
+    Escribirme por WhatsApp →
+  </a>
+</section>
+
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <a href="#"><img src="logo.png" alt="Matiz Fotografía" style="height:28px;width:auto;display:block;filter:brightness(0) invert(1);opacity:.6;"></a>
+  <p>© 2026 · Franco Figueroa · Huánuco, Perú</p>
+</footer>
+
+
+<script>
+  const io = new IntersectionObserver(
+    entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }),
+    { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+  );
+  document.querySelectorAll('.r').forEach(el => io.observe(el));
+</script>
+
+<script src="menu.js"></script>
+</body>
+</html>
