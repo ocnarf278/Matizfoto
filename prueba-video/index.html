@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Prueba de video | Matiz Fotografía</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../portafolio/portafolio.css">
+  <link rel="stylesheet" href="../menu.css">
+  <style>
+    .aviso { background: var(--amber); color: #fff; text-align: center; font-size: .78rem; letter-spacing: .06em; padding: 10px 6%; margin-top: 66px; }
+    .etiqueta { display: inline-block; font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); padding: 6px 12px; margin-bottom: 26px; }
+    .video { position: relative; aspect-ratio: 16 / 9; background: #021920; border-radius: 2px; overflow: hidden; box-shadow: 0 24px 60px rgba(2, 25, 32, .18); }
+    .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+    /* Opción 1: en Quién soy */
+    .op1 { padding: 90px 0 100px; }
+    .quien { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+    .quien h2 { font-size: clamp(1.8rem, 3.2vw, 2.6rem); margin-bottom: 22px; }
+    .quien p { color: var(--muted); margin-bottom: 16px; font-size: 1rem; }
+    .quien .pie-video { margin-top: 14px; font-family: var(--ital); font-style: italic; font-size: 1.15rem; color: var(--muted); }
+    .btn-oscuro { background: var(--teal); color: #fff; margin-top: 10px; }
+    .btn-oscuro:hover { background: var(--teal2); }
+
+    /* Opción 2: sección destacada */
+    .op2 { background: var(--teal); color: #fff; padding: clamp(80px, 10vw, 120px) 6%; text-align: center; position: relative; overflow: hidden; }
+    .op2::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 0%, rgba(224,123,0,.14), transparent 60%); }
+    .op2 > * { position: relative; }
+    .op2 .etiqueta { color: rgba(255,255,255,.55); border-color: rgba(255,255,255,.2); }
+    .op2 .tag { color: rgba(255,255,255,.45); }
+    .op2 h2 em { color: #F4B35E; }
+    .op2 p { color: rgba(255,255,255,.6); max-width: 34rem; margin: 18px auto 44px; }
+    .op2 .video { max-width: 980px; margin: 0 auto; box-shadow: 0 30px 80px rgba(0,0,0,.35); }
+    .op2 .acciones { margin-top: 44px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+    @media (max-width: 860px) { .quien { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<nav class="nav site-nav">
+  <a href="../" class="nav-logo logo"><img src="../logo.png" alt="Matiz Fotografía" style="height:38px;width:auto;display:block;"></a>
+  <ul class="nav-links" id="menu-principal">
+    <li><a href="../">Inicio</a></li>
+    <li><a href="../portafolio/">Portafolio</a></li>
+    <li><a href="../#servicios">Servicios</a></li>
+    <li><a href="../#quien">Quién soy</a></li>
+    <li><a href="../bodas.html">Cotización</a></li>
+    <li class="menu-cta"><a class="btn btn-amber" href="https://wa.me/51986556723?text=Hola%2C%20me%20interesa%20una%20sesi%C3%B3n%20con%20Matiz%20Fotograf%C3%ADa" target="_blank" rel="noopener">Agenda una sesión</a></li>
+  </ul>
+  <div class="nav-right">
+    <a class="btn btn-amber" href="https://wa.me/51986556723?text=Hola%2C%20me%20interesa%20una%20sesi%C3%B3n%20con%20Matiz%20Fotograf%C3%ADa" target="_blank" rel="noopener">Agenda una sesión</a>
+    <button class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="aviso">Página de prueba — no aparece en el menú ni en Google. Compara las dos opciones y elige una.</div>
+
+<!-- OPCIÓN 1: video en la sección "Quién soy" -->
+<section class="op1">
+  <div class="wrap">
+    <span class="etiqueta">Opción 1 · En "Quién soy" (página de inicio)</span>
+    <div class="quien">
+      <div>
+        <div class="video"><iframe src="https://player.vimeo.com/video/1252235226?h=0095a5d72f&amp;title=0&amp;byline=0&amp;portrait=0&amp;color=E07B00&amp;dnt=1" title="Sesión en Tomaykichwa — Matiz Fotografía" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+        <p class="pie-video">Así se vive una sesión conmigo — Tomaykichwa, Huánuco.</p>
+      </div>
+      <div>
+        <span class="tag">Quién está detrás del lente</span>
+        <h2>Soy Franco Figueroa. No soy el fotógrafo que posa a la gente. Soy el que los <em>acompaña.</em></h2>
+        <p>Llevo más de 8 años fotografiando parejas que no quieren el álbum genérico — quieren el suyo. El que huele a nervios antes del sí, a risas en el carro, a una mirada que no sabe que la están mirando.</p>
+        <p>Prefiero el sol de las 5 de la tarde al estudio más equipado del mundo. Prefiero que se rían a que posen.</p>
+        <a class="btn btn-oscuro" href="https://wa.me/51986556723?text=Hola,%20me%20interesa%20una%20sesi%C3%B3n%20con%20Matiz%20Fotograf%C3%ADa" target="_blank" rel="noopener">Hablemos de tu historia →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPCIÓN 2: sección destacada a todo el ancho -->
+<section class="op2">
+  <span class="etiqueta">Opción 2 · Sección destacada (inicio, cotización o portafolio)</span>
+  <span class="tag">Detrás de cámaras</span>
+  <h2>Así es una sesión <em>conmigo.</em></h2>
+  <p>Sin poses forzadas ni horas de espera. Caminamos, conversamos y dejo que pase lo que tenga que pasar. Este es un vistazo a una sesión en Tomaykichwa.</p>
+  <div class="video"><iframe src="https://player.vimeo.com/video/1252235226?h=0095a5d72f&amp;title=0&amp;byline=0&amp;portrait=0&amp;color=E07B00&amp;dnt=1" title="Sesión en Tomaykichwa — Matiz Fotografía" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+  <div class="acciones">
+    <a class="btn btn-amber" href="https://wa.me/51986556723?text=Hola%20Franco,%20vi%20tu%20video%20y%20quiero%20una%20sesi%C3%B3n" target="_blank" rel="noopener">Quiero mi sesión →</a>
+    <a class="btn btn-ghost" href="../portafolio/">Ver portafolio</a>
+  </div>
+</section>
+
+<footer>
+  <a href="../"><img src="../logo.png" alt="Matiz Fotografía"></a>
+  <p>© 2026 Matiz Fotografía · Huánuco, Perú · <a href="https://instagram.com/matizfoto_" target="_blank" rel="noopener">@matizfoto_</a></p>
+</footer>
+
+<script src="../menu.js"></script>
+</body>
+</html>
